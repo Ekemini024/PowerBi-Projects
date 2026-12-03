@@ -58,4 +58,4 @@ The dataset covers 36 months (2022–2024) and contains 85,410 loads.
 Data cleaning, data modeling, DAX, KPI design, dashboard design, data validation, and business storytelling.
 
 ## Project Files
-(Logistics Analysis Dashboard)[https://github.com/Ekemini024/PowerBi-Projects/blob/main/Logistics-Dashboard/Ekemini's%20Capstone%20Project.pbix]
+[Logistics Analysis Dashboard](https://github.com/Ekemini024/PowerBi-Projects/blob/main/Logistics-Dashboard/Ekemini's%20Capstone%20Project.pbix)
